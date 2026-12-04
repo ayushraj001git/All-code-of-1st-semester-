@@ -10,3 +10,18 @@ document.addEventListener("DOMContentLoaded", () => {
 		alert("Hello");
 	});
 });
+
+
+
+
+let price = 70
+
+if (price < 10) {
+	console.log("Cheap")
+} else if (price < 50) {
+	console.log("Good Price")
+} else if (price < 100) {
+	console.log("Okay")
+} else {
+	console.log("Too Expensive")
+}
